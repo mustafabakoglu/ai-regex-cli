@@ -1,0 +1,35 @@
+{
+  "name": "ai-regex-cli",
+  "version": "1.0.0",
+  "description": "Generate useful regex patterns and test examples from plain-language presets",
+  "type": "module",
+  "main": "bin/cli.js",
+  "bin": {
+    "ai-regex": "./bin/cli.js"
+  },
+  "scripts": {
+    "check": "node bin/cli.js --help"
+  },
+  "keywords": [
+    "regex",
+    "regular-expression",
+    "validation",
+    "cli",
+    "developer-tools",
+    "javascript",
+    "patterns"
+  ],
+  "author": "mustafabakoglu",
+  "license": "MIT",
+  "homepage": "https://github.com/mustafabakoglu/ai-regex-cli#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mustafabakoglu/ai-regex-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mustafabakoglu/ai-regex-cli/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
